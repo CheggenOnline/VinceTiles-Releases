@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "first-installation-2026-11-18",
+      "path": "packages/2026-11-18/Vince-Tiles-First-Installation-CANDIDATE-20261118.zip",
+      "status": "candidate",
+      "customerInstallVerified": false,
+      "sizeBytes": 249205,
+      "sha256": "efa6a20bce7fb4942961c99adfa3f9415dc0088880591b53db5234e3efa4b2b1"
+    },
+    {
+      "id": "customer-v2-source-candidate",
+      "path": "packages/v2-source-candidate/Vince-Tiles-Customer-v2-SOURCE-CANDIDATE.zip",
+      "status": "source-candidate",
+      "installable": false,
+      "sizeBytes": 359743,
+      "sha256": "b265612e28f24d0d2d2b3169fd17386021fb660ca46510ede7bbf5e45a73b220"
+    }
+  ]
+}
